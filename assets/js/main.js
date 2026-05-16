@@ -154,9 +154,18 @@
       </div>`;
   }
 
+  function mobileFab() {
+    return `
+      <a class="mobile-fab" href="${config.brand.phoneHref}" aria-label="Call intake" data-mobile-fab>
+        <span>${icons.phone}</span>
+        <strong>Call</strong>
+      </a>`;
+  }
+
   document.querySelectorAll("[data-site-header]").forEach((node) => (node.innerHTML = header()));
   document.querySelectorAll("[data-site-footer]").forEach((node) => (node.innerHTML = footer()));
   document.body.insertAdjacentHTML("beforeend", pageLoader());
+  document.body.insertAdjacentHTML("beforeend", mobileFab());
   document.querySelectorAll("[data-icon]").forEach((node) => {
     node.innerHTML = icons[node.dataset.icon] || icons.check;
   });
@@ -215,6 +224,16 @@
   const syncHeader = () => headerNode && headerNode.classList.toggle("is-solid", window.scrollY > 24);
   syncHeader();
   window.addEventListener("scroll", syncHeader, { passive: true });
+
+  const mobileFabNode = document.querySelector("[data-mobile-fab]");
+  const syncMobileFab = () => {
+    if (!mobileFabNode) return;
+    const show = window.matchMedia("(max-width: 760px)").matches && window.scrollY > 180;
+    mobileFabNode.classList.toggle("is-visible", show);
+  };
+  syncMobileFab();
+  window.addEventListener("scroll", syncMobileFab, { passive: true });
+  window.addEventListener("resize", syncMobileFab);
 
   const menu = document.querySelector("[data-menu]");
   const openBtn = document.querySelector("[data-menu-open]");
