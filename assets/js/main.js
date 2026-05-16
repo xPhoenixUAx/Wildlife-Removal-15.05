@@ -76,6 +76,7 @@
         <div class="mobile-menu-panel">
           <button class="menu-close" type="button" aria-label="Close menu" data-menu-close>${icons.close}</button>
           <a href="${link("index.html")}">Home</a>
+          <a href="${link("services.html")}">All Services</a>
           ${config.services.map((item) => `<a href="${link(item.url)}">${item.title}</a>`).join("")}
           <a href="${link("about.html")}">About</a>
           <a href="${link("contact.html")}">Contact</a>
@@ -220,6 +221,11 @@
     document.body.classList.toggle("menu-locked", open);
   }
   openBtn && openBtn.addEventListener("click", () => setMenu(true));
+  headerNode && headerNode.addEventListener("click", (event) => {
+    if (window.innerWidth > 900) return;
+    if (event.clientX < window.innerWidth - 88 || event.clientY > 78) return;
+    setMenu(true);
+  });
   closeBtn && closeBtn.addEventListener("click", () => setMenu(false));
   menu && menu.addEventListener("click", (event) => {
     if (event.target.matches("a") || event.target === menu) setMenu(false);
