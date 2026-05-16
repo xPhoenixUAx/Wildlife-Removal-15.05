@@ -13,6 +13,28 @@
   align-items: center;
   padding-top: 86px;
 }
+.about-intro-copy {
+  text-align: center;
+}
+.about-intro-copy .eyebrow {
+  display: flex;
+  width: max-content;
+  max-width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+  margin-left: 0;
+  margin-right: auto;
+}
+.about-intro-copy h2,
+.about-intro-copy .lead,
+.about-intro-copy .check-list {
+  margin-left: auto;
+  margin-right: auto;
+}
+.about-intro-copy .check-list {
+  display: inline-block;
+  text-align: left;
+}
 .about-photo-collage {
   display: grid;
   grid-template-columns: 1fr .72fr;
@@ -326,7 +348,7 @@ body:has(.contact-layout) .plain-hero .lead {
   font-size: 1.05rem;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1120px) {
   .contact-layout,
   .about-intro,
   .about-split,

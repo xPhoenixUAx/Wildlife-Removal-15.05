@@ -14,6 +14,12 @@
   margin: 0 auto;
 }
 .hero .lead { color: rgba(255,253,248,.94); }
+.hero h1,
+.hero .lead {
+  text-align: left;
+  margin-left: 0;
+  margin-right: auto;
+}
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 40px; }
 .intro-panel {
   display: grid;
@@ -154,7 +160,7 @@
   padding: 1px;
 }
 .band .section-head {
-  align-items: start;
+  align-items: center;
 }
 .band .section-head h2 {
   max-width: 880px;
@@ -341,7 +347,7 @@
   align-items: center;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1120px) {
   .hero {
     min-height: 760px;
     align-items: center;

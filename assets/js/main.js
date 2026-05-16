@@ -75,11 +75,17 @@
       <div class="mobile-menu" data-menu aria-hidden="true">
         <div class="mobile-menu-panel">
           <button class="menu-close" type="button" aria-label="Close menu" data-menu-close>${icons.close}</button>
-          <a href="${link("index.html")}">Home</a>
-          <a href="${link("services.html")}">All Services</a>
-          ${config.services.map((item) => `<a href="${link(item.url)}">${item.title}</a>`).join("")}
-          <a href="${link("about.html")}">About</a>
-          <a href="${link("contact.html")}">Contact</a>
+          <nav class="mobile-menu-main" aria-label="Main mobile navigation">
+            <span class="mobile-menu-label">Main pages</span>
+            <a href="${link("index.html")}">Home</a>
+            <a href="${link("about.html")}">About</a>
+            <a href="${link("contact.html")}">Contact</a>
+          </nav>
+          <nav class="mobile-menu-services" aria-label="Mobile service navigation">
+            <span class="mobile-menu-label">Service groups</span>
+            <a class="mobile-menu-all" href="${link("services.html")}">All Services</a>
+            ${config.services.map((item) => `<a href="${link(item.url)}">${item.title}</a>`).join("")}
+          </nav>
           <a class="btn btn-primary" href="${config.brand.phoneHref}">${config.cta.secondary}</a>
         </div>
       </div>`;
@@ -100,16 +106,16 @@
             <h2>Service Groups</h2>
             ${config.services.map((item) => `<a href="${link(item.url)}">${item.title}</a>`).join("")}
           </div>
+          <div class="footer-links footer-legal">
+            <h2>Legal</h2>
+            ${config.legalLinks.map((item) => `<a href="${link(item.url)}">${item.label}</a>`).join("")}
+          </div>
           <div class="footer-contact">
             <h2>Contact</h2>
             <a href="${config.brand.phoneHref}">${config.brand.phone}</a>
             <a href="${config.brand.emailHref}">${config.brand.email}</a>
             <p>${config.brand.hours}</p>
             <p>${config.brand.serviceArea}</p>
-          </div>
-          <div class="footer-links footer-legal">
-            <h2>Legal</h2>
-            ${config.legalLinks.map((item) => `<a href="${link(item.url)}">${item.label}</a>`).join("")}
           </div>
         </div>
         <div class="footer-disclaimer">
