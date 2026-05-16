@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request Wildlife Help | Field & Habitat</title>
+  <meta name="description" content="Request wildlife removal intake for humane removal, exclusion, cleanup, odor response, bird and bat control, or urgent inspection coordination.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="shortcut icon" href="assets/images/favicon.ico">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/legal.css">
+</head>
+<body>
+  <div data-site-header></div>
+  <main>
+    <section class="plain-hero architectural">
+      <div class="container reveal">
+        <p class="eyebrow">Tell us what changed</p>
+        <h1>Send the details that help a provider confirm the right scope.</h1>
+        <p class="lead">Describe the animal activity, where it is happening, when you hear or see it, and whether you have photos of entry points, droppings, damage, or access conditions.</p>
+      </div>
+    </section>
+    <section class="container contact-layout">
+      <aside class="contact-card reveal">
+        <p class="eyebrow">Before you submit</p>
+        <h2>A few details make the first call better.</h2>
+        <ul class="check-list">
+          <li>Keep people and pets away from wildlife.</li>
+          <li>Do not block suspected exits until a provider confirms the plan.</li>
+          <li>For bites, dangerous animals, fire, gas, or electrical risk, contact emergency services or utilities.</li>
+        </ul>
+        <div class="contact-rhythm">
+          <div><span data-icon="camera"></span><strong>Useful photos</strong><p>Entry points, droppings, vents, damage, and safe exterior angles.</p></div>
+          <div><span data-icon="phone"></span><strong>Daily intake</strong><p><a href="tel:+18334101142">(833) 410-1142</a><br>7:00 AM - 9:00 PM</p></div>
+        </div>
+      </aside>
+      <form class="contact-form reveal" data-contact-form>
+        <label>Full name <input name="name" autocomplete="name" required></label>
+        <label>Phone <input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>Service type
+          <select name="service" required>
+            <option value="">Choose one</option>
+            <option>Humane removal or exclusion</option>
+            <option>Attic or crawlspace cleanup</option>
+            <option>Bird or bat control</option>
+            <option>Dead animal or odor response</option>
+            <option>Urgent inspection intake</option>
+          </select>
+        </label>
+        <label>Property ZIP code <input name="zip" inputmode="numeric" required></label>
+        <label>What is happening? <textarea name="message" placeholder="Where is the activity, when do you notice it, and what evidence have you seen?" required></textarea></label>
+        <button class="btn btn-primary" type="submit">Send Intake Request</button>
+      </form>
+    </section>
+  </main>
+  <div class="modal" data-modal>
+    <div class="modal-card">
+      <h2>Request received</h2>
+      <p>Your static demo form has been captured on-screen. In a production build this would route to the intake system or CRM.</p>
+      <button class="btn btn-primary" type="button" data-modal-close>Close</button>
+    </div>
+  </div>
+  <div data-site-footer></div>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
